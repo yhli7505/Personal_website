@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Manager Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>Product Manager</h1>
+            </div>
+            <div class="navbar-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Me</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="navbar-toggle">
+                <button id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Hello, I'm <span class="highlight">Product Manager</span></h2>
+                <p>Passionate about creating user-centric products that solve real problems</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary">Get in Touch</a>
+                    <a href="#experience" class="btn secondary">View Experience</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a dedicated product manager with over 5 years of experience in the tech industry. I specialize in end-to-end product development, from ideation to launch, with a focus on user experience and business value.</p>
+                    <p>My background in both technical and business domains allows me to bridge the gap between engineering teams and stakeholders, ensuring that products not only meet technical requirements but also deliver meaningful value to users.</p>
+                    <div class="skills">
+                        <h3>Key Skills</h3>
+                        <div class="skill-list">
+                            <span class="skill">Product Strategy</span>
+                            <span class="skill">User Research</span>
+                            <span class="skill">Agile Methodologies</span>
+                            <span class="skill">Data Analysis</span>
+                            <span class="skill">UX Design</span>
+                            <span class="skill">Stakeholder Management</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20product%20manager%20portrait%2C%20confident%20pose%2C%20business%20attire%2C%20clean%20background&image_size=portrait_4_3" alt="Product Manager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Senior Product Manager</h3>
+                        <h4>Tech Company Inc.</h4>
+                        <p>Lead product development for a SaaS platform with 100K+ users. Responsible for product strategy, roadmap planning, and cross-functional team collaboration.</p>
+                        <ul>
+                            <li>Launched 3 major product releases, increasing user engagement by 40%</li>
+                            <li>Implemented data-driven decision making processes, resulting in 25% improvement in conversion rates</li>
+                            <li>Managed a team of 5 product managers and coordinated with engineering, design, and marketing teams</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2019 - 2022</div>
+                    <div class="timeline-content">
+                        <h3>Product Manager</h3>
+                        <h4>Startup XYZ</h4>
+                        <p>Developed and launched a mobile app from scratch, growing user base to 50K+ within 12 months.</p>
+                        <ul>
+                            <li>Conducted user research and usability testing to inform product decisions</li>
+                            <li>Collaborated with engineering team to prioritize features and resolve technical challenges</li>
+                            <li>Created product documentation and training materials for internal teams</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2017 - 2019</div>
+                    <div class="timeline-content">
+                        <h3>Product Analyst</h3>
+                        <h4>Enterprise Solutions Ltd.</h4>
+                        <p>Supported product management team with market research, competitive analysis, and data analytics.</p>
+                        <ul>
+                            <li>Analyzed user behavior data to identify trends and opportunities</li>
+                            <li>Created product requirement documents and user stories</li>
+                            <li>Assisted in product launch campaigns and user onboarding</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>Feel free to reach out for any opportunities or questions. I'm always open to discussing new projects, creative ideas, or potential collaborations.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+86 123 4567 8910</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="linkedin"></i>
+                            <span>linkedin.com/in/username</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Product Manager Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
